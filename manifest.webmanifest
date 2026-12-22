@@ -1,0 +1,24 @@
+{
+  "name": "Chiluka — Your Dharmic Partner",
+  "short_name": "Chiluka",
+  "description": "Daily panchāṅga, festivals and vratas for your city, the family calendar of śrāddha and janma tithis, pūjā guides and written answers from a senior Jyotishi.",
+  "id": "/",
+  "start_url": "/today?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8EE",
+  "theme_color": "#FF6A00",
+  "lang": "en",
+  "categories": ["lifestyle", "education"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Today's panchāṅga", "url": "/today?source=app", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Festivals", "url": "/festivals", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Family calendar", "url": "/family-calendar", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

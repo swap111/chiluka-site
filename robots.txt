@@ -1,0 +1,16 @@
+# Chiluka — Vedic Astrology
+
+User-agent: *
+Allow: /
+
+# Don't index account-internal pages
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /billing
+Disallow: /confirm-payment
+Disallow: /dakshina/
+Disallow: /family-calendar/
+
+Sitemap: https://chiluka.online/sitemap.xml
+Sitemap: https://chiluka.online/sitemap-festivals.xml
+Sitemap: https://chiluka.online/sitemap-learn.xml
